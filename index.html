@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Records</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .logo-link {
+            display: inline-block;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .logo-link:hover {
+            transform: scale(1.05);
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+        }
+        
+        .logo {
+            max-width: 600px;
+            width: 90vw;
+            height: auto;
+        }
+        
+        .tagline {
+            margin-top: 2rem;
+            font-size: 1.2rem;
+            color: #000000;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .tagline span {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(90deg, #FECE02, #FF8A00, #9A1914);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .info {
+            margin-top: 3rem;
+            max-width: 600px;
+            text-align: left;
+            padding: 2rem;
+            background-color: #ffffff;
+            border-left: 4px solid #FF8A00;
+        }
+        
+        .info h2 {
+            color: #000000;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, #FECE02, #FF8A00, #9A1914);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .info p {
+            color: #000000;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        .bandcamp-link {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #000000;
+        }
+        
+        .bandcamp-link a {
+            color: #9A1914;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        
+        .bandcamp-link a:hover {
+            color: #FF8A00;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="https://fieldrecords.bandcamp.com/" target="_blank" rel="noopener noreferrer" class="logo-link">
+            <img src="img/field-logo.jpg" alt="Field Records Logo" class="logo">
+        </a>
+        <p class="tagline">
+            <a href="https://fieldrecords.bandcamp.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                <span>Visit our Bandcamp</span>
+            </a>
+        </p>
+        <div class="info">
+            <h2>About Field Records</h2>
+            <p>Field Records was an independent record label dedicated to discovering and promoting exceptional music. We believed in the power of sound to connect people and create meaningful experiences.</p>
+            <p>Explore our catalog on Bandcamp to discover our releases and support independent artists.</p>
+            <div class="bandcamp-link">
+                <a href="https://fieldrecords.bandcamp.com/" target="_blank" rel="noopener noreferrer">https://fieldrecords.bandcamp.com/</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
